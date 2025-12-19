@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Js Tasks-Day11</title>
+</head>
+<body>
+    <u>21.Create a program to check if a number is divisible by both 3 and 5</u><br><br>
+    <script>
+    var num = 15;
+
+    if (num % 3 === 0 && num % 5 === 0) {
+        document.write(num + " is divisible by both 3 and 5");
+    } else {
+        document.write(num + " is NOT divisible by both 3 and 5");
+    }
+    </script><br><br><hr>
+
+    <u>22.Use assignment operators (+=, -=) to modify values inside a loop</u><br><br>
+    <script>
+    var num = 10;
+    document.write("Initial value: " + num + "<br><br>");
+
+    // Using += inside loop
+    for (var i = 1; i <= 5; i++) {
+        num += 2;   
+        document.write("After += 2 (Loop " + i + "): " + num + "<br>");
+    }
+    document.write("<br>");
+
+    // Using -= inside loop
+    for (var j = 1; j <= 3; j++) {
+        num -= 1;   
+        document.write("After -= 1 (Loop " + j + "): " + num + "<br>");
+    }
+    </script><br><br><hr>
+
+    <u>23.Find the square and cube of a number using the ** operator</u><br><br>
+    <script>
+    var num = 4;
+
+    var square = num ** 2;
+    var cube = num ** 3;
+
+    document.write((num) + "<br>");
+    document.write((square) + "<br>");
+    document.write( cube);
+    </script><br><br><hr>
+
+    <u>24.Check if a given year is a century year (ends with 00 and divisible by 400).</u><br><br>
+    <script>
+        var year = 2000;
+
+    if (year % 100 === 0 && year % 400 === 0) {
+        document.write(year + " is a century year and divisible by 400.");
+    } else {
+        document.write(year + " is NOT a century year divisible by 400.");
+    }
+    </script><br><br><hr>
+
+    <u>25.Write a program to check if a character is a vowel or consonant</u><br><br>
+    <script>
+    var char = 'E'; 
+    var lowerChar = char.toLowerCase();
+
+    if (lowerChar === 'a' || lowerChar === 'e' || lowerChar === 'i' || lowerChar === 'o' || lowerChar === 'u') {
+        document.write(char + " is a Vowel.");
+    } else if (lowerChar >= 'a' && lowerChar <= 'z') {
+        document.write(char + " is a Consonant.");
+    } else {
+        document.write(char + " is not an alphabet character.");
+    }
+    </script><br><br><hr>
+
+    <u>26.Use if-else to check if a number is a multiple of 10</u><br><br>
+    <script>
+    var num = 50;
+
+    if (num % 10 === 0) {
+        document.write(num + " is a multiple of 10.");
+    } else {
+        document.write(num + " is NOT a multiple of 10.");
+    }
+    </script><br><br><hr>
+
+    <u>27.Compare two numbers and print the greater one.</u><br><br>
+    <script>
+    var num1 = 25; // First number
+    var num2 = 40; // Second number
+
+    if (num1 > num2) {
+        document.write(num1 + " is greater than " + num2);
+    } else if (num2 > num1) {
+        document.write(num2 + " is greater than " + num1);
+    } else {
+        document.write("Both numbers are equal");
+    }
+    </script><br><br><hr>
+
+    <u>28.Use switch to build a simple calculator (+, -, *, /).</u><br><br>
+    <script>
+        var num1 = 20;    
+    var num2 = 10;    
+    var operator = '*';  
+
+    switch(operator) {
+        case '+':
+            document.write(num1 + " + " + num2 + " = " + (num1 + num2));
+            break;
+        case '-':
+            document.write(num1 + " - " + num2 + " = " + (num1 - num2));
+            break;
+        case '*':
+            document.write(num1 + " * " + num2 + " = " + (num1 * num2));
+            break;
+        case '/':
+            if(num2 !== 0) {
+                document.write(num1 + " / " + num2 + " = " + (num1 / num2));
+            } else {
+                document.write("Division by zero is not allowed");
+            }
+            break;
+        default:
+            document.write("Invalid operator! Please use +, -, *, /");
+    }
+    </script><br><br><hr>
+
+    <u>29.Use ternary operator to determine if a number is negative or not</u><br><br>
+    <script>
+    var num = -5; // You can change the number
+
+    var result = (num < 0) ? num + " is negative" : num + " is not negative";
+
+    document.write(result);
+    </script><br><br><hr>
+
+    <u>30.Create a program to categorize age: child (<13), teen (13–19), adult (20-59), senior(60+)</u><br><br>
+    <script>
+         var age = 60; // You can change the age
+
+    if (age < 13) {
+        document.write("Age " + age + " : Child");
+    } else if (age >= 13 && age <= 19) {
+        document.write("Age " + age + " : Teen");
+    } else if (age >= 20 && age <= 59) {
+        document.write("Age " + age + " : Adult");
+    } else if (age >= 60) {
+        document.write("Age " + age + " : Senior");
+    } else {
+        document.write("Invalid age");
+    }
+    </script><br><br><hr>
+
+    <u>31.Check if a string is empty using if statement</u><br><br>
+    <script>
+    var str = ""; // You can change the string
+
+    if (str === "") {
+        document.write("The string is empty.");
+    } else {
+        document.write("The string is not empty.");
+    }
+    </script><br><br><hr>
+
+    <u>32.Use switch to determine the number of days in a given month (by name)</u><br><br>
+    <script>
+    var month = "January"; // You can change the month
+    var days;
+
+    switch(month.toLowerCase()) { // Convert to lowercase for case-insensitive match
+        case "january":
+        case "march":
+        case "may":
+        case "july":
+        case "august":
+        case "october":
+        case "december":
+            days = 31;
+            break;
+        case "april":
+        case "june":
+        case "september":
+        case "november":
+            days = 30;
+            break;
+        case "february":
+            days = 28; // Ignoring leap year for simplicity
+            break;
+        default:
+            document.write("Invalid month name!");
+            days = null;
+    }
+
+    if (days) {
+        document.write(month + " has " + days + " days.");
+    }
+    </script><br><br><hr>
+
+    <u>33.Use if-else to check whether a triangle is valid (sum of 3 angles = 180).</u><br><br>
+    <script>
+    var angle1 = 60; // First angle
+    var angle2 = 60; // Second angle
+    var angle3 = 60; // Third angle
+
+    var sum = angle1 + angle2 + angle3;
+
+    if (sum === 180 && angle1 > 0 && angle2 > 0 && angle3 > 0) {
+        document.write("The triangle is valid.");
+    } else {
+        document.write("The triangle is NOT valid.");
+    }
+    </script><br><br><hr>
+
+    <u>34.Print the first 10 multiples of 3</u><br><br>
+    <script>
+         var num = 
+
+    document.write("First 10 multiples of 3:<br>");
+
+    for (var i = 1; i <= 10; i++) {
+        document.write(num * i + "<br>");
+    }
+    </script><br><br><hr>
+
+    <u>35.Create a countdown timer (from 10 to 1 using while loop)</u><br><br>
+    <script>
+     var count = 10;
+    document.write("Countdown:<br>");
+
+    while (count >= 1) {
+        document.write(count + "<br>");
+        count--; // Decrease by 1
+    }
+
+    document.write("Blast off!");
+    </script>
+    </body>
+</html>

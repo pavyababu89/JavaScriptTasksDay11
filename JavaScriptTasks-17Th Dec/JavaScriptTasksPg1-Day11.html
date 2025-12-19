@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Tasks Day 11 Page 1</title>
+</head>
+<body>
+    <u>1.Write a function to add two numbers and return the result</u><br><br>
+    <script>
+        function add(a, b) {
+        return a + b;
+}
+let result = add(3, 5); 
+document.write(JSON.stringify(result));
+    </script><br><br><hr>
+
+    <u>2.Create a program that checks if a number is positive, negative, or zero</u><br><br>
+    <script>
+  function checkNumber(num) {
+  let result;
+
+  if (num > 0) {
+    result = "Positive number";
+  } else if (num < 0) {
+    result = "Negative number";
+  } else {
+    result = "Zero";
+  }
+document.write(JSON.stringify(result));
+}
+checkNumber(10);
+checkNumber(-5);
+checkNumber(0);
+    </script><br><br><hr>
+
+    <u>3.Use a for loop to print numbers from 1 to 10</u><br><br>
+    <script>
+        for (let i = 1; i <= 10; i++) {
+        document.write(JSON.stringify(i));
+}
+    </script><br><br><hr>
+
+    <u>4.Use a while loop to count down from 5 to 1</u><br><br>
+    <script>
+    let i = 5;
+
+    while (i >= 1) {
+    document.write(JSON.stringify(i));
+  i--;
+}
+    </script><br><br><hr>
+
+    <u>5.Create an object representing a car (model, year, color), and display its properties</u><br><br>
+    <script>
+        const car = {
+            model: "Toyota",
+            year: 2022,
+            color: "Red"
+        };
+        document.write(JSON.stringify(car));
+    </script><br><br><hr>
+
+    <u>6.Add and remove elements from an array of fruits</u><br><br>
+    <script>
+    let fruits = ["Apple", "Banana", "Mango"];
+    fruits.push("Orange");      // add to end
+    fruits.unshift("Grapes");   // add to beginning
+
+    document.write(JSON.stringify(fruits+"<br>"+"<br>"));
+    fruits.pop();    // remove from end
+    fruits.shift();  // remove from beginning
+
+    document.write(JSON.stringify(fruits));
+    </script><br><br><hr>
+
+    <u>7.Write a function to check if a number is prime</u><br><br>
+    <script>
+    function isPrime(num) {
+    if (num <= 1) {
+        return false;
+    }
+
+    for (let i = 2; i <= Math.sqrt(num); i++) {
+    if (num % i === 0) {
+      return false;
+    }
+  }
+
+    return true;
+}
+    document.write(JSON.stringify(isPrime(7 ))+ "<br>");  
+    document.write(JSON.stringify(isPrime(10))); 
+    </script><br><br><hr>
+
+    <u>8.Create a program that calculates the factorial of a number</u><br><br>
+    <script>
+    function factorial(n) {
+    if (n < 0) {
+        return null; // factorial not defined for negative numbers
+    }
+
+    let result = 1;
+    for (let i = 1; i <= n; i++) {
+    result *= i; // multiply result by i
+    }
+    return result;
+}
+    document.write(JSON.stringify(factorial(5))+ "<br>"); 
+    document.write(JSON.stringify(factorial(0)) + "<br>"); 
+    document.write(JSON.stringify(factorial(-3))); 
+        </script><br><br><hr>
+
+    <u>9.Create a function that returns the largest number in an array</u><br><br>
+    <script>
+    function findLargest(arr) {
+    if (arr.length === 0) return null; // handle empty array
+
+    let largest = arr[0];
+
+    for (let i = 1; i < arr.length; i++) {
+    if (arr[i] > largest) {
+      largest = arr[i];
+    }
+  }
+
+  return largest;
+}
+const numbers = [10, 5, 20, 8, 15];
+document.write(JSON.stringify(findLargest(numbers))); 
+    </script><br><br><hr>
+
+    <u>10.Create a nested object, and access inner values</u><br><br>
+    <script>
+  const person = {
+  name: "Alice",
+  age: 30,
+  address: {
+    street: "123 Main St",
+    city: "New York",
+    country: "USA"
+  },
+  hobbies: ["Reading", "Traveling"]
+};
+
+    // Accessing inner values
+    document.write(JSON.stringify(person.address.city)+"<br>");     // "New York"
+    document.write(JSON.stringify(person.address.street)+"<br>");   // "123 Main St"
+    document.write(JSON.stringify(person.hobbies[0])+"<br>");      // "Reading"
+    document.write(JSON.stringify(person.hobbies[1])+"<br");      // "Traveling"
+
+    // Access the whole nested object
+    document.write(JSON.stringify(person.address)+"<br>");       
+    </script><br><br><hr>
+</body>
+</html>

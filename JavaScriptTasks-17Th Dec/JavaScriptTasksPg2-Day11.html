@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Js Tasks Day 11</title>
+</head>
+<body>
+    <u>11.Use switch to display the day of the week based on a number (1–7).</u><br><br>
+    <script>
+    let dayNumber = 3; // Change this value from 1 to 7
+    let day;
+
+    switch (dayNumber) {
+    case 1:
+        day = "Sunday";
+        break;
+    case 2:
+        day = "Monday";
+        break;
+    case 3:
+        day = "Tuesday";
+        break;
+    case 4:
+        day = "Wednesday";
+        break;
+    case 5:
+        day = "Thursday";
+        break;
+    case 6:
+        day = "Friday";
+        break;
+    case 7:
+        day = "Saturday";
+        break;
+    default:
+        day = "Invalid day number";
+    }
+
+    document.write(day);
+    </script><br><br><hr>
+
+    <u>12.Use Math.random() to simulate a dice roll (1 to 6).</u><br><br>
+    <script>
+    let diceRoll = Math.floor(Math.random() * 6) + 1;
+
+    document.write(diceRoll);
+    </script><br><br><hr>
+
+    <u>13.Create a function that reverses a string and prints it</u><br><br>
+    <script>
+    function reverseString(str) {
+    let reversed = "";
+
+    for (let i = str.length - 1; i >= 0; i--) {
+    reversed = reversed + str[i];
+    }
+    document.write(reversed);
+}
+    reverseString("hello");
+    </script><br><br><hr>
+
+    <u>14.Use increment (++) and decrement (--) operators on a variable</u><br><br>
+    <script>
+        let count = 5;
+
+        count++;   // increment
+        document.write((count)+"<br>");
+
+        count--;   // decrement
+        document.write((count)+"<br>");
+    </script><br><br>
+
+    <u>15.Write a program to swap two numbers using a third variable.</u><br><br>
+    <script>
+        let a = 5;
+        let b = 10;
+
+        let temp;   // third variable
+
+        temp = a;   // store a in temp
+        a = b;      // assign b to a
+        b = temp;   // assign temp to b
+
+        document.write((a)+"<br>");
+        document.write((b)+"<br>");
+    </script><br><br><hr>
+
+    <u>16.Write a program to find the largest of 3 numbers using logical operators</u><br><br>
+    <script>
+        let num1 = 10;
+        let num2 = 25;
+        let num3  = 15;
+
+        if (num1 >= num2 && num1 >= num3) {
+        document.write("Largest number is:", num1);
+        } 
+        else if (num2 >= num1 && num2 >= num3) {
+        document.write("Largest number is:", num2);
+        } 
+        else {
+        document.write("Largest number is:", num3);
+        }
+    </script><br><br><hr>
+
+    <u>17.Create a calculator that supports +, -, *, /, and % operators using if-else</u><br><br>
+    <script>
+        let num4 = 10;
+        let num5 = 5;
+        let operator = "*"; // +  -  *  /  %
+
+        let result;
+
+        if (operator === "+") {
+        result = num4 + num5;
+        }
+        else if (operator === "-") {
+        result = num4 - num5;
+        }
+        else if (operator === "*") {
+        result = num4 * num5;
+        }
+        else if (operator === "/") {
+        result = num4 / num5;
+        }
+        else if (operator === "%") {
+        result = num4 % num5;
+        }
+        else {
+        document.write("Invalid operator");
+        }
+        document.write("Result:", result);
+    </script><br><br><hr>
+
+    <u>18.Check whether a number is even or odd using modulus operator</u><br><br>
+    <script>
+    let number = 7;
+
+    if (number % 2 === 0) {
+    document.write("Even number");
+    } else {
+    document.write("Odd number");
+    }
+    </script><br><br><hr>
+
+    <u>19.Use ternary operator to check if age >= 18 (Eligible for vote).</u><br><br>
+    <script>
+    let age = 16;
+
+    let result1 = (age >= 18) 
+        ? "Eligible for vote" 
+        : "Not eligible for vote";
+
+    document.write(result1);
+    </script><br><br><hr>
+
+    <u>20.Demonstrate the difference between == and === operators</u><br><br>
+    <script>
+        let e = 5;
+        let f = "5";
+
+        document.write("Using == : ");
+        document.write(e == f);   // true
+        document.write("<br><br>");
+
+        document.write("Using === : ");
+        document.write(e === f);  // false
+    </script><br><br>
+
+</body>
+</html>
